@@ -1,0 +1,28 @@
+SYNERGY PHARMACY  /  Interactive demo
+Rasta Peth, Pune
+
+Extract the whole folder and open index.html in Chrome or Edge. Keep the assets folder beside the HTML file. No build or installation is required. The map link opens an external neighbourhood map.
+
+CUSTOMER WALKTHROUGH
+1. Search for Cetaphil, try the wishlist, then add an item to your cart.
+2. Open the full cart and apply SYNERGY10. Try guest checkout or sign in with the sample mobile number and demo code 123456.
+3. Choose pickup or delivery. Try Pune PIN 411011. Choose a payment option and place a simulated order.
+4. Advance its status, print a sample invoice or reorder in My orders.
+5. Use the sample prescription to try the review queue. Do not enter private information.
+6. Open the price list, search, export Excel or use Print / Save as PDF. The offline QR contains sample prices. When hosted it links to the price page.
+
+STAFF WALKTHROUGH
+Choose Staff demo in the footer and enter PIN 2468. Edit stock or pricing, then open the product in the storefront. Import & export supports updates from the staff Excel template. Keep item IDs, names and pack sizes unchanged. Use only your own exported workbook.
+
+DEMO BOUNDARIES
+The same browser shares all demo activity, including sample profiles, simulated orders and staff changes. Sign-out does not erase them. Local storage behaviour can vary when opening a file directly. Reset by clearing the browser's data for this demo or using a fresh browser profile. There is no server, real authentication, clinical service, online order, payment, GPS tracking or messaging. Refill reminders and stock alerts are local records. No uploaded prescription is sent or saved. Use fictional data only.
+
+All prices, stock, expiry dates, staff, locations and credentials are examples. Product labels and some detailed instructions and help text are in English. Photos and product images are sourced externally. See assets/credits.txt for source URLs and library notices. Confirm rights and replace example content before publishing.
+
+STOCK VIDEO
+The clips are silent edits of Pexels videos. See assets/video/sources.txt for the individual sources. The homepage advances at the end of each clip. Single clips hold their final frame until you click, choose Replay or revisit the page. The pause button stops background motion across the store until you press Play. Reduced motion and blocked autoplay use still frames. Product pack shots and staff portraits remain still.
+
+REGISTRATION
+Select Pharmacy registration at the top of the desktop site, in the mobile menu or in the footer. Staff demo → Licences lets you edit example licence data, publish a dated weekly inventory snapshot and open the printable counter QR. Publish again after inventory changes. This is a local simulation. The offline QR encodes sample text, not a live website. A public counter link requires a hosted page with shared data verified from another device.
+
+The page is a demonstration, not a certificate. Verify real licence records, authorised staff photos, stock, manufacturer price documents and applicable notices before launch. The UP hospital price table is a separate illustration. Official sources are linked on the page.

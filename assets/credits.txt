@@ -1,0 +1,654 @@
+Synergy Pharmacy demo | External photography and pack shots for concept review. Confirm rights or replace before public use. No affiliation with the pictured brands.
+
+136.jpg   https://cdn01.pharmeasy.in/dam/products_otc/281751/revital-men-complete-multivitamin-with-natural-ginseng-60-capsules-6.01-1749723606.jpg
+91.jpg   https://images.apollo247.in/pub/media/catalog/product/o/n/one0174_1-sep24.png
+146.jpg   https://cdn01.pharmeasy.in/dam/products_otc/B33928/sebamed-gentle-facial-cleanser-for-oily-combination-skin-ph-55-tube-150-ml-6.1-1737181997.jpg
+156.jpg   https://cdn01.pharmeasy.in/dam/products_otc/E94713/omnigel-spray-100g-6.1-1775912084.jpg
+87.jpg   https://images.apollo247.in/pub/media/catalog/product/v/l/vlc0346_1.jpg
+124.jpg   https://cdn01.pharmeasy.in/dam/products_otc/P59795/dettol-original-soap-pack-of-4-x-60g-each-2-1739869140.jpg
+125.jpg   https://cdn01.pharmeasy.in/dam/products_otc/A97865/inlife-zinc-picolinate-and-gluconate-132mg-elemental-zinc-with-copper-1mg-120-veg-capsules-6.01-1798191550.jpg
+130.jpg   https://cdn01.pharmeasy.in/dam/products_otc/T22634/liveasy-wellness-calcium-magnesium-vitamin-d3-zinc-bones-dental-health-bottle-60-tabs-6.01-1758608889.jpg
+135.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I05582/dr-morepen-gluco-one-blood-glucose-test-strip-bg-03-50-nos-2-1785931683.jpg
+145.jpg   https://cdn01.pharmeasy.in/dam/products_otc/119870/nasoclear-065-bottle-of-20ml-nasal-spray-6.01-1796125720.jpg
+100.jpg   https://images.apollo247.in/pub/media/catalog/product/O/N/ONE0130_1-AUG23_1.jpg
+45.jpg   https://images.unsplash.com/photo-1655865556450-98430857f6b1
+62.jpg   https://images.unsplash.com/photo-1757801752791-8bcd63cec878
+15.jpg   https://images.unsplash.com/photo-1707129785947-ddc627a8bab9
+hero.jpg   https://images.unsplash.com/photo-1628771065518-0d82f1938462
+
+Outfit font
+Copyright 2021 The Outfit Project Authors (https://github.com/Outfitio/Outfit-Fonts)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+Lucide icons
+ISC License
+
+Copyright (c) 2026 Lucide Icons and Contributors
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES
+WITH REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF
+MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES
+WHATSOEVER RESULTING FROM LOSS OF USE, DATA OR PROFITS, WHETHER IN AN
+ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING OUT OF
+OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.
+
+---
+
+The following Lucide icons are derived from the Feather project:
+
+airplay, alert-circle, alert-octagon, alert-triangle, aperture, arrow-down-circle, arrow-down-left, arrow-down-right, arrow-down, arrow-left-circle, arrow-left, arrow-right-circle, arrow-right, arrow-up-circle, arrow-up-left, arrow-up-right, arrow-up, at-sign, calendar, cast, check, chevron-down, chevron-left, chevron-right, chevron-up, chevrons-down, chevrons-left, chevrons-right, chevrons-up, circle, clipboard, clock, code, columns, command, compass, corner-down-left, corner-down-right, corner-left-down, corner-left-up, corner-right-down, corner-right-up, corner-up-left, corner-up-right, crosshair, database, divide-circle, divide-square, dollar-sign, download, external-link, feather, frown, hash, headphones, help-circle, info, italic, key, layout, life-buoy, link-2, link, loader, lock, log-in, log-out, maximize, meh, minimize, minimize-2, minus-circle, minus-square, minus, monitor, moon, more-horizontal, more-vertical, move, music, navigation-2, navigation, octagon, pause-circle, percent, plus-circle, plus-square, plus, power, radio, rss, search, server, share, shopping-bag, sidebar, smartphone, smile, square, table-2, tablet, target, terminal, trash-2, trash, triangle, tv, type, upload, x-circle, x-octagon, x-square, x, zoom-in, zoom-out
+
+The MIT License (MIT) (for the icons listed above)
+
+Copyright (c) 2013-present Cole Bemis
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Synergy Pharmacy • private demo. No endorsement implied. Verify usage rights before publication.
+p0.jpg   https://cdn01.pharmeasy.in/dam/products_otc/T60720/pharmeasy-multivitamin-multimineral-immunity-booster-complete-nutrition-bottle-of-60-6.01-1760074392.jpg
+p1.jpg   https://cdn01.pharmeasy.in/dam/products_otc/V34192/pharmeasy-vitamin-d3-supports-bone-health-helps-in-absorption-of-calcium-bottle-of-60-6.1-1732016812.jpg
+p2.jpg   https://cdn01.pharmeasy.in/dam/products_otc/P71315/pharmeasy-vitamin-b-complex-with-folic-acid-improves-energy-heart-eye-health-bottle-of-60-6.1-1733729443.jpg
+p3.jpg   https://cdn01.pharmeasy.in/dam/products_otc/Z08870/pharmeasy-vitamin-c-990mg-with-zinc-10mg-powerful-immunity-booster-60-veg-tablets-6.01-1736147742.jpg
+p4.jpg   https://cdn01.pharmeasy.in/dam/products_otc/G67452/pharmeasy-bone-voyage-calcium-magnesium-vitamin-d3-zinc-bones-dental-health-60-tablets-6.1-1791378735.jpg
+p5.jpg   https://cdn01.pharmeasy.in/dam/products_otc/D18575/pharmeasy-biotin-10000mcg-for-hair-skin-nails-bottle-of-60-6.01-1752228322.jpg
+p6.jpg   https://cdn01.pharmeasy.in/dam/products_otc/T22634/liveasy-wellness-calcium-magnesium-vitamin-d3-zinc-bones-dental-health-bottle-60-tabs-6.01-1758608889.jpg
+p7.jpg   https://cdn01.pharmeasy.in/dam/products_otc/E79162/liveasy-wellness-multivitamin-multimineral-immunity-booster-complete-nutrition-bottle-of-60-2-1763622422.jpg
+p8.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I14791/accu-chek-instant-s-glucometer-kit-with-free-10-strips-6.1-1726640112.jpg
+p9.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I05582/dr-morepen-gluco-one-blood-glucose-test-strip-bg-03-50-nos-2-1785931683.jpg
+p10.jpg   https://cdn01.pharmeasy.in/dam/products_otc/M46470/sugar-free-monk-fruit-sweetener-100-gm-6.01-1795004173.jpg
+p11.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I34661/pentasure-dm-diabetes-care-nutritional-drink-manages-blood-sugar-vanilla-flavor-jar-1-kg-6.01-1786522787.jpg
+p12.jpg   https://cdn01.pharmeasy.in/dam/products_otc/000665/accu-chek-active-glucometer-test-strips-box-of-50-6.1-1734607563.jpg
+p13.jpg   https://cdn01.pharmeasy.in/dam/products_otc/M01493/protinex-diabetes-care-nutrition-drink-creamy-vanilla-flavour-jar-400-gm-6.1-1774280666.jpg
+p14.jpg   https://cdn01.pharmeasy.in/dam/products_otc/274946/contour-plus-blood-glucose-50-test-strips-6.1-1798119258.jpg
+p15.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I32680/accu-chek-instant-glucometer-test-strips-box-of-50-1-1669710365.jpg
+p16.jpg   https://cdn01.pharmeasy.in/dam/products_otc/N37764/onetouch-select-plus-test-strips-pack-of-50-strips-for-use-with-onetouch-select-plus-simple-6.1-1738850170.jpg
+p17.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I40419/venusia-max-intensive-moisturizing-lotion-normal-to-dry-skin-500-gm-6.1-1786624215.jpg
+p18.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I37851/photostable-gold-matte-finish-spf-55-sunscreen-gel-50g-6.01-1751531493.jpg
+p19.jpg   https://cdn01.pharmeasy.in/dam/products_otc/G87793/biluma-advance-night-cream-45-gm-6.01-1779088006.jpg
+p20.jpg   https://cdn01.pharmeasy.in/dam/products_otc/180461/venusia-max-intensive-moisturizing-for-dry-and-very-dry-skin-cream-150-gm-6.1-1776239048.jpg
+p21.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I00623/cetaphil-gentle-skin-cleanser-125ml-2-1671740876.jpg
+p22.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I01037/uv-doux-spf-50-tube-of-50gm-silicone-sunscreen-gel-2-1707908006.jpg
+p23.jpg   https://cdn01.pharmeasy.in/dam/products_otc/G33205/ahaglow-advanced-tube-of-50gm-face-wash-gel-2-1793859945.jpg
+p24.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I44880/acne-uv-spf-50-sunscreen-gel-50-gm-1.1-1752212523.jpg
+p25.jpg   https://cdn01.pharmeasy.in/dam/products_otc/270382/scalpe-plus-expert-anti-dandruff-shampoo-bottle-of-75ml-2-1737968403.jpg
+p26.jpg   https://cdn01.pharmeasy.in/dam/products_otc/344683/cuticolor-hair-coloring-cream-30-dark-brown-ammonia-ppd-free-60-gm-6.01-1787219784.jpg
+p27.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I00187/trilast-hair-solution-60ml-6.1-1769607728.jpg
+p28.jpg   https://cdn01.pharmeasy.in/dam/products_otc/208838/mildy-tube-of-100ml-shampoo-2-1671741077.jpg
+p29.jpg   https://cdn01.pharmeasy.in/dam/products_otc/J27752/bontress-pro-scalp-serum-5-capixyl-3-redensyl-3-anagain-3-procapil-60-ml-2-1797260949.jpg
+p30.jpg   https://cdn01.pharmeasy.in/dam/products_otc/E01851/scalpe-pro-anti-dandruff-shampoo-100-ml-6.01-1790161402.jpg
+p31.jpg   https://cdn01.pharmeasy.in/dam/products_otc/K41197/trilast-stem-intensive-hair-serum-60-ml-6.1-1796905250.jpg
+p32.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I09514/triclenz-hair-cleanser-bottle-of-250-ml-2-1731743238.jpg
+p33.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I04899/sensodyne-sensitive-repair-protect-toothpaste-tube-of-100-g-2-1671741191.jpg
+p34.jpg   https://cdn01.pharmeasy.in/dam/products_otc/X82721/thermokind-advance-toothpaste-50-gm-2-1791868485.jpg
+p35.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I08007/sensodyne-rapid-relief-toothpaste-tube-of-80-g-2-1744712238.jpg
+p36.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I39861/thermokind-f-spearmint-flavour-sugar-free-for-sensitive-teeth-oral-gel-50-gm-2-1791868147.jpg
+p37.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I04900/sensodyne-toothbrush-sensitive-toothbrush-with-soft-rounded-bristles-3-pieces-buy-2-get-1-free-6.1-1671741572.jpg
+p38.jpg   https://cdn01.pharmeasy.in/dam/products_otc/191873/cheerio-035-oral-gel-tube-75gm-1-1797414956.jpg
+p39.jpg   https://cdn01.pharmeasy.in/dam/products_otc/329886/sensodyne-sensitive-fresh-gel-toothpaste-tube-of-150-g-6.1-1680252159.jpg
+p40.jpg   https://cdn01.pharmeasy.in/dam/products_otc/L79483/shy-nm-tube-of-50-gm-toothpaste-6.1-1763032203.jpg
+p41.jpg   https://cdn01.pharmeasy.in/dam/products_otc/X87513/sensodent-kf-cavity-protection-toothpaste-75gm-6.01-1727961824.jpg
+p42.jpg   https://cdn01.pharmeasy.in/dam/products_otc/P65856/kidodent-bubblegum-mouthwash-150ml-6.1-1775912483.jpg
+p43.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I04263/cetaphil-baby-daily-lotion-with-shea-butter-400-ml-6.01-1761719580.jpg
+p44.jpg   https://cdn01.pharmeasy.in/dam/products_otc/G99222/daffy-ph-55-bottle-of-200ml-baby-lotion-6.01-1778156820.jpg
+p45.jpg   https://cdn01.pharmeasy.in/dam/products_otc/O23714/tedibar-atogla-baby-lotion-200-ml-allantoin-hypoallergenic-dermatologically-tested-6.1-1759471086.jpg
+p46.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I14416/prohance-mom-chocolate-nutrition-drink-jar-of-400-g-2-1749791070.jpg
+p47.jpg   https://cdn01.pharmeasy.in/dam/products_otc/196224/sebamed-baby-cleansing-bar-ph-55-100-gm-2-1740394813.jpg
+p48.jpg   https://cdn01.pharmeasy.in/dam/products_otc/196240/tedibar-bathing-bar-75gm-1-1702541897.jpg
+p49.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I13424/tedibar-spoo-gentle-baby-shampoo-no-tearsgentle-on-scalpno1-pediatrician-prescribed-125ml-6.1-1731310435.jpg
+p50.jpg   https://cdn01.pharmeasy.in/dam/products_otc/219859/tedibar-b4-nappi-baby-rash-cream-tube-of-75-g-1-1725437724.jpg
+p51.jpg   https://cdn01.pharmeasy.in/dam/products_otc/226830/prega-news-pregnancy-test-kit-1-1754294108.jpg
+p52.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I39010/whisper-ultra-hygiene-comfort-xl-plus-sanitary-pads-pack-of-44-6.01-1790144657.jpg
+p53.jpg   https://cdn01.pharmeasy.in/dam/products_otc/224994/vwash-plus-intimate-wash-bottle-of-100-ml-1-1675663805.jpg
+p54.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I32120/lactacyd-feminine-ph-52-bottle-of-100ml-hygiene-wash-6.1-1752905480.jpg
+p55.jpg   https://cdn01.pharmeasy.in/dam/products_otc/E26917/ova-news-by-prega-news-ovulation-detection-kit-6-test-kits-2-1674797014.jpg
+p56.jpg   https://cdn01.pharmeasy.in/dam/products_otc/V39411/dhootapapeshwar-shatavari-kalpa-granules-jar-600-gm-6.1-1796889857.jpg
+p57.jpg   https://cdn01.pharmeasy.in/dam/products_otc/O69517/clean-and-dry-intimate-wash-bottle-of-190-ml-2-1632777742.jpg
+p58.jpg   https://cdn01.pharmeasy.in/dam/products_otc/O93083/sunstop-gold-spf-55-sunscreen-gel-50-gm-6.1-1787553438.jpg
+p59.jpg   https://cdn01.pharmeasy.in/dam/products_otc/J21997/aquasoft-day-spf-50-plus-advanced-hydration-day-cream-150gm-6.1-1769607854.jpg
+p60.jpg   https://cdn01.pharmeasy.in/dam/products_otc/329499/himalaya-bresol-syrup-200ml-2-1762766467.jpg
+p61.jpg   https://cdn01.pharmeasy.in/dam/products_otc/105900/himalaya-liv52-ds-60-tablets-2-1796129588.jpg
+p62.jpg   https://cdn01.pharmeasy.in/dam/products_otc/105920/himalaya-liv52-100-tablets-6.01-1796129629.jpg
+p63.jpg   https://cdn01.pharmeasy.in/dam/products_otc/L52476/zandu-nityam-30-tablets-pack-of-1-ayurvedic-laxative-overnight-relief-from-constipation-6.1-1781597448.jpg
+p64.jpg   https://cdn01.pharmeasy.in/dam/products_otc/M57242/amrutanjan-advanced-back-pain-roll-on-bottle-of-50-ml-2-1654234591.jpg
+p65.jpg   https://cdn01.pharmeasy.in/dam/products_otc/F31145/zandu-pain-relief-balm-bottle-of-50-ml-6.01-1778162953.jpg
+p66.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I06462/dr-ortho-ayurvedic-oil-120-ml-3-1791369912.jpg
+p67.jpg   https://cdn01.pharmeasy.in/dam/products_otc/186800/zandu-pancharishta-ayurvedic-digestive-tonic-450ml-6.1-1769518380.jpg
+p68.jpg   https://cdn01.pharmeasy.in/dam/products_otc/100341/himalaya-koflet-h-for-relief-from-cough-sore-throat-ginger-flavour-6-lozenges-2-1796124274.jpg
+p69.jpg   https://cdn01.pharmeasy.in/dam/products_otc/082015/himalaya-gasex-bottle-100-tablets-2-1791958331.jpg
+p70.jpg   https://cdn01.pharmeasy.in/dam/products_otc/158085/himalaya-septilin-tablets-60s-6.1-1743139248.jpg
+p71.jpg   https://cdn01.pharmeasy.in/dam/products_otc/H62270/liveasy-pro-modern-orthopedic-solution-knee-cap-medium-size-1-nos-2-1775745320.jpg
+p72.jpg   https://cdn01.pharmeasy.in/dam/products_otc/R79110/liveasy-wrist-brace-pro-universal-2-1775745872.jpg
+p73.jpg   https://cdn01.pharmeasy.in/dam/products_otc/T56997/liveasy-pro-ortho-care-lumbar-sacro-support-belt-m-6.1-1775744641.jpg
+p74.jpg   https://cdn01.pharmeasy.in/dam/products_otc/C28778/liveasy-ankle-support-prevents-swelling-boosts-performance-size-medium-1-nos-1-1776076923.jpg
+p75.jpg   https://cdn01.pharmeasy.in/dam/products_otc/F50181/liveasy-essentials-pro-cotton-10-cm-x-4-m-crepe-bandage-1-nos-2-1689851332.jpg
+p76.jpg   https://cdn01.pharmeasy.in/dam/products_otc/U20590/liveasy-ortho-care-hot-water-bag-relieves-pain-relaxes-sore-muscles-red-2l-2-1733819044.jpg
+p77.jpg   https://cdn01.pharmeasy.in/dam/products_otc/H28446/liveasy-ortho-care-cool-eye-mask-provides-relief-to-stressed-dry-eyes-reduces-dark-circles-6.1-1775912010.jpg
+p78.jpg   https://cdn01.pharmeasy.in/dam/products_otc/D42975/liveasy-ortho-care-reusable-hot-and-cold-gel-pack-6.01-1775731306.jpg
+p79.jpg   https://cdn01.pharmeasy.in/dam/products_otc/L32154/liveasy-ortho-care-cotton-crepe-bandage-reduces-strain-sprain-swelling-8-cms-x-4-meters-2-1775729498.jpg
+p80.jpg   https://cdn01.pharmeasy.in/dam/products_otc/J26528/liveasy-ortho-care-varicose-vein-stockings-medium-6.01-1775741511.jpg
+p81.jpg   https://cdn01.pharmeasy.in/dam/products_otc/V83240/liveasy-ortho-care-neck-support-comfortable-cervival-collar-medium-1-1641788693.jpg
+p82.jpg   https://cdn01.pharmeasy.in/dam/products_otc/H78276/slaney-slanpro-protein-powder-vanilla-flavour-400g-6.01-1782104040.jpg
+p83.jpg   https://cdn01.pharmeasy.in/dam/products_otc/087031/grd-vanilla-sugar-free-whey-protein-jar-of-200-g-6.1-1749026254.jpg
+p84.jpg   https://cdn01.pharmeasy.in/dam/products_otc/J64776/prohance-hp-high-protein-vanilla-flavour-jar-oral-powder-400-g-2-1750056543.jpg
+p85.jpg   https://cdn01.pharmeasy.in/dam/products_otc/087025/grd-chocolate-whey-protein-tin-of-200-g-6.1-1749026729.jpg
+p86.jpg   https://cdn01.pharmeasy.in/dam/products_otc/A66839/optimum-nutrition-on-gold-standard-100-whey-protein-double-rich-chocolate-flavour-454gm-powder-6.01-1774858498.jpg
+p87.jpg   https://cdn01.pharmeasy.in/dam/products_otc/A42348/muscleblaze-beginners-whey-protein-powder-chocolate-1kg-12g-protein-per-scoop-6.01-1786624051.jpg
+p88.jpg   https://cdn01.pharmeasy.in/dam/products_otc/K58828/on-creatine-monohydrate-100g-ind-2-1688035160.jpg
+p89.jpg   https://cdn01.pharmeasy.in/dam/products_otc/087035/grd-vanilla-whey-protein-tin-of-200-g-2-1796124344.jpg
+p90.jpg   https://cdn01.pharmeasy.in/dam/products_otc/U10611/oziva-protein-herbs-for-men-chocolate-500g-for-muscle-building-clean-2-1671742336.jpg
+p91.jpg   https://cdn01.pharmeasy.in/dam/products_otc/P88395/omron-digital-mc-246-thermometer-1-6.1-1791020901.jpg
+p92.jpg   https://cdn01.pharmeasy.in/dam/products_otc/L46153/liveasy-digital-thermometer-let-01-1-nos-2-1747217882.jpg
+p93.jpg   https://cdn01.pharmeasy.in/dam/products_otc/C59636/control-d-thermometer-1-1654252158.jpg
+p94.jpg   https://cdn01.pharmeasy.in/dam/products_otc/O66081/medtech-digital-thermometer-tmp-02-2-1676604254.jpg
+p95.jpg   https://cdn01.pharmeasy.in/dam/products_otc/Q40087/accusure-non-contact-thermometer-2-1733895653.jpg
+p96.jpg   https://cdn01.pharmeasy.in/dam/products_otc/L64088/yuwell-infrared-ir-non-contact-forehead-thermometer-yt-1-white-2-1664197265.jpg
+p97.jpg   https://cdn01.pharmeasy.in/dam/products_otc/X64892/bpl-medical-technologies-ir-d2-bpl-accudigit-ir-d2-non-contact-infrared-thermometer-white-2-1746441178.jpg
+p98.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I34090/dr-morepen-bp-02-blood-pressure-monitor-6.1-1728899804.jpg
+p99.jpg   https://cdn01.pharmeasy.in/dam/products_otc/I06295/omron-hem-7120-bp-monitor-2-1788498959.jpg
+p100.jpg   https://cdn01.pharmeasy.in/dam/products_otc/D04145/dr-morepen-blood-pressure-monitor-model-bp-14-6.1-1728900113.jpg
+p101.jpg   https://cdn01.pharmeasy.in/dam/products_otc/Y79335/omron-hem-7124-bp-monitor-2-1757587505.jpg
+p102.jpg   https://cdn01.pharmeasy.in/dam/products_otc/V63989/accusure-as-bp-digital-monitor-2-1671741637.jpg
+p103.jpg   https://cdn01.pharmeasy.in/dam/products_otc/V95116/omron-hem-6161-fully-automatic-wrist-blood-pressure-monitor-with-intellisense-technology-2-1757586779.jpg
+p104.jpg   https://cdn01.pharmeasy.in/dam/products_otc/W42450/omron-hem-7143t1-a-digital-bluetooth-blood-pressure-monitor-6.1-1779082865.jpg
+p105.jpg   https://cdn01.pharmeasy.in/dam/products_otc/A43356/beurer-bm-28-upper-arm-blood-pressure-monitorwith-adaptor-2-1641794803.jpg
+p106.jpg   https://cdn01.pharmeasy.in/dam/products_otc/W37339/omron-bp-monitor-hem-7156-6.1-1768208712.jpg
+67.jpg  https://images.apollo247.in/pub/media/catalog/product/n/i/niv0424-1.jpg
+70.jpg  https://images.apollo247.in/pub/media/catalog/product/V/A/VAS0545_1.jpg
+71.jpg  https://images.apollo247.in/pub/media/catalog/product/0/3/0328_dabur_rtp_350g_carton.jpg
+77.jpg  https://images.apollo247.in/pub/media/catalog/product/d/a/dabur_vatika_henna_amla_health_shampoo-1.jpg
+83.jpg  https://images.apollo247.in/pub/media/catalog/product/n/i/niv0680_1-_1_.jpg
+u0.jpg  https://images.unsplash.com/photo-1631549916768-4119b2e5f926
+u1.jpg  https://images.unsplash.com/photo-1773946836315-bd8269b62b93
+u2.jpg  https://images.unsplash.com/photo-1607619056574-7b8d3ee536b2
+u3.jpg  https://images.unsplash.com/photo-1760614034530-a0d34463e03d
+u4.jpg  https://images.unsplash.com/photo-1642055514517-7b52288890ec
+u5.jpg  https://images.unsplash.com/photo-1576602976047-174e57a47881
+u6.jpg  https://images.unsplash.com/photo-1757800945999-ed0fa905d0f5
+u9.jpg  https://images.unsplash.com/photo-1576671081837-49000212a370
+u10.jpg  https://images.unsplash.com/photo-1760074032600-36943c264fbf
+u11.jpg  https://images.unsplash.com/photo-1587854692152-cbe660dbde88
+u13.jpg  https://images.unsplash.com/photo-1580281657527-47f249e8f4df
+u14.jpg  https://images.unsplash.com/photo-1576091358783-a212ec293ff3
+u15.jpg  https://images.unsplash.com/photo-1471864190281-a93a3070b6de
+u17.jpg  https://images.unsplash.com/photo-1580281657529-557a6abb6387
+u18.jpg  https://images.unsplash.com/photo-1573883430697-4c3479aae6b9
+u19.jpg  https://images.unsplash.com/photo-1580281658223-9b93f18ae9ae
+u20.jpg  https://images.unsplash.com/photo-1563213126-a4273aed2016
+u21.jpg  https://images.unsplash.com/photo-1583088580009-2d947c3e90a6
+u22.jpg  https://images.unsplash.com/photo-1585435557343-3b092031a831
+u23.jpg  https://images.unsplash.com/photo-1549477754-350cf45a1772
+u25.jpg  https://images.unsplash.com/photo-1581182800629-7d90925ad072
+u26.jpg  https://images.unsplash.com/photo-1761718210089-ba3bb5ccb54f
+u29.jpg  https://images.unsplash.com/photo-1555820585-c5ae44394b79
+u30.jpg  https://images.unsplash.com/photo-1585945037805-5fd82c2e60b1
+u32.jpg  https://images.unsplash.com/photo-1580870069867-74c57ee1bb07
+u33.jpg  https://images.unsplash.com/photo-1761864293811-d6e937225df4
+u35.jpg  https://images.unsplash.com/photo-1765691622563-a57c825c8223
+u36.jpg  https://images.unsplash.com/photo-1619451427882-6aaaded0cc61
+u38.jpg  https://images.unsplash.com/photo-1608571423902-eed4a5ad8108
+u41.jpg  https://images.unsplash.com/photo-1758506971986-b0d0edebd8d5
+u42.jpg  https://images.unsplash.com/photo-1517836357463-d25dfeac3438
+u47.jpg  https://images.unsplash.com/photo-1571902943202-507ec2618e8f
+u49.jpg  https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b
+u52.jpg  https://images.unsplash.com/photo-1607962837359-5e7e89f86776
+u55.jpg  https://images.unsplash.com/photo-1615486511484-92e172cc4fe0
+u56.jpg  https://images.unsplash.com/photo-1758691462123-8a17ae95d203
+u58.jpg  https://images.unsplash.com/photo-1758691462413-b07dee2933fe
+u59.jpg  https://images.unsplash.com/photo-1631815587646-b85a1bb027e1
+u60.jpg  https://images.unsplash.com/photo-1700832082152-0416a3ee5e60
+u62.jpg  https://images.unsplash.com/photo-1725870953863-4ad4db0acfc2
+u63.jpg  https://images.unsplash.com/photo-1758691462285-9e2db8b8dc44
+u65.jpg  https://images.unsplash.com/photo-1763070282954-c6f7c27d6ffa
+u67.jpg  https://images.unsplash.com/photo-1623658045230-605cb00c80d6
+u69.jpg  https://images.unsplash.com/photo-1631815590016-ebce183022ce
+u71.jpg  https://images.unsplash.com/photo-1773243086577-5a98bc868a2f
+u75.jpg  https://images.unsplash.com/photo-1560707854-fb9a10eeaace
+u76.jpg  https://images.unsplash.com/photo-1773243086593-d36487e39a0b
+u78.jpg  https://images.unsplash.com/photo-1759559585493-8f3a10cec180
+u83.jpg  https://images.unsplash.com/photo-1583710457367-47de0ea21fef
+u84.jpg  https://images.unsplash.com/photo-1551934262-db2d7dd517f4
+u86.jpg  https://images.unsplash.com/photo-1778036086681-17b229d095a4
+u87.jpg  https://images.unsplash.com/photo-1565071783280-719b01b29912
+u88.jpg  https://images.unsplash.com/photo-1777726832876-f65ff08b1305
+u90.jpg  https://images.unsplash.com/photo-1624362772755-4d5843e67047
+u93.jpg  https://images.unsplash.com/photo-1778036086729-ef4bd0d460c3
+u94.jpg  https://images.unsplash.com/photo-1662695090603-ed8f959732c3
+u96.jpg  https://images.unsplash.com/photo-1610348725531-843dff563e2c
+u97.jpg  https://images.unsplash.com/photo-1546548970-71785318a17b
+u99.jpg  https://images.unsplash.com/photo-1559087316-6b27308e53f6
+u100.jpg  https://images.unsplash.com/photo-1512621776951-a57141f2eefd
+u102.jpg  https://images.unsplash.com/photo-1506126613408-eca07ce68773
+u105.jpg  https://images.unsplash.com/photo-1762375212814-21dfcb0bfb38
+
+manrope
+Copyright 2018 The Manrope Project Authors (https://github.com/googlefonts/manrope)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+http://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+inter
+Copyright 2020 The Inter Project Authors (https://github.com/rsms/inter)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+noto-sans-devanagari
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/devanagari)
+
+This Font Software is licensed under the SIL Open Font License, Version 1.1.
+This license is copied below, and is also available with a FAQ at:
+https://scripts.sil.org/OFL
+
+
+-----------------------------------------------------------
+SIL OPEN FONT LICENSE Version 1.1 - 26 February 2007
+-----------------------------------------------------------
+
+PREAMBLE
+The goals of the Open Font License (OFL) are to stimulate worldwide
+development of collaborative font projects, to support the font creation
+efforts of academic and linguistic communities, and to provide a free and
+open framework in which fonts may be shared and improved in partnership
+with others.
+
+The OFL allows the licensed fonts to be used, studied, modified and
+redistributed freely as long as they are not sold by themselves. The
+fonts, including any derivative works, can be bundled, embedded, 
+redistributed and/or sold with any software provided that any reserved
+names are not used by derivative works. The fonts and derivatives,
+however, cannot be released under any other type of license. The
+requirement for fonts to remain under this license does not apply
+to any document created using the fonts or their derivatives.
+
+DEFINITIONS
+"Font Software" refers to the set of files released by the Copyright
+Holder(s) under this license and clearly marked as such. This may
+include source files, build scripts and documentation.
+
+"Reserved Font Name" refers to any names specified as such after the
+copyright statement(s).
+
+"Original Version" refers to the collection of Font Software components as
+distributed by the Copyright Holder(s).
+
+"Modified Version" refers to any derivative made by adding to, deleting,
+or substituting -- in part or in whole -- any of the components of the
+Original Version, by changing formats or by porting the Font Software to a
+new environment.
+
+"Author" refers to any designer, engineer, programmer, technical
+writer or other person who contributed to the Font Software.
+
+PERMISSION & CONDITIONS
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of the Font Software, to use, study, copy, merge, embed, modify,
+redistribute, and sell modified and unmodified copies of the Font
+Software, subject to the following conditions:
+
+1) Neither the Font Software nor any of its individual components,
+in Original or Modified Versions, may be sold by itself.
+
+2) Original or Modified Versions of the Font Software may be bundled,
+redistributed and/or sold with any software, provided that each copy
+contains the above copyright notice and this license. These can be
+included either as stand-alone text files, human-readable headers or
+in the appropriate machine-readable metadata fields within text or
+binary files as long as those fields can be easily viewed by the user.
+
+3) No Modified Version of the Font Software may use the Reserved Font
+Name(s) unless explicit written permission is granted by the corresponding
+Copyright Holder. This restriction only applies to the primary font name as
+presented to the users.
+
+4) The name(s) of the Copyright Holder(s) or the Author(s) of the Font
+Software shall not be used to promote, endorse or advertise any
+Modified Version, except to acknowledge the contribution(s) of the
+Copyright Holder(s) and the Author(s) or with their explicit written
+permission.
+
+5) The Font Software, modified or unmodified, in part or in whole,
+must be distributed entirely under this license, and must not be
+distributed under any other license. The requirement for fonts to
+remain under this license does not apply to any document created
+using the Font Software.
+
+TERMINATION
+This license becomes null and void if any of the above conditions are
+not met.
+
+DISCLAIMER
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT
+OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE
+COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY,
+INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL
+DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
+FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM
+OTHER DEALINGS IN THE FONT SOFTWARE.
+
+qrcode/license
+The MIT License (MIT)
+
+Copyright (c) 2012 Ryan Day
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the "Software"), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+
+exceljs/LICENSE
+The MIT License (MIT)
+
+Copyright (c) 2014-2019 Guyon Roche
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
